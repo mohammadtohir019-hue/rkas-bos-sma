@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RKAS BOS SMA</title>
+<meta name="description" content="Aplikasi penyusunan dan pemantauan RKAS Dana BOS Reguler SMA sesuai Permendikdasmen No. 8 Tahun 2026.">
+<meta name="theme-color" content="#1B5E20">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RKAS BOS">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./css/style.css?v=1.0.0">
+</head>
+<body>
+<div id="progres"></div>
+
+<div id="login" class="hidden"></div>
+
+<div id="shell" class="hidden">
+  <aside id="sidebar" aria-label="Menu utama">
+    <div class="sb-brand"><span class="logo"><i data-ik="grad"></i></span><div><b>SMA Negeri</b><span>RKAS BOS Reguler</span></div></div>
+    <nav class="sb-nav"></nav>
+    <div class="sb-foot"><button id="btnKeluar"><i data-ik="logout"></i> Keluar</button></div>
+  </aside>
+  <div id="utama">
+    <header id="topbar">
+      <div class="judul"><div class="krum">Beranda</div><h1>Dashboard</h1></div>
+      <span class="pil tahun hide-m">Tahun Anggaran</span>
+      <span class="pil peran hide-m">Admin</span>
+      <button class="ikon-btn hidden" id="btnPasang" title="Pasang aplikasi" aria-label="Pasang aplikasi"><i data-ik="download"></i></button>
+      <button class="ikon-btn" id="btnSegar" title="Segarkan data" aria-label="Segarkan data"><i data-ik="refresh"></i></button>
+      <button class="ikon-btn bel" aria-label="Pemberitahuan"><i data-ik="bell"></i><span class="titik" style="display:none"></span></button>
+      <span class="avatar" aria-hidden="true">A</span>
+    </header>
+    <main id="isi"></main>
+  </div>
+  <nav id="bottomnav" aria-label="Menu bawah"></nav>
+</div>
+
+<div id="lapis"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="./js/config.js?v=1.0.0"></script>
+<script src="./js/ikon.js?v=1.0.0"></script>
+<script src="./js/core.js?v=1.0.0"></script>
+<script src="./js/halaman-1.js?v=1.0.0"></script>
+<script src="./js/halaman-2.js?v=1.0.0"></script>
+<script src="./js/halaman-3.js?v=1.0.0"></script>
+<script src="./js/app.js?v=1.0.0"></script>
+</body>
+</html>
